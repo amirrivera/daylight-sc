@@ -76,28 +76,10 @@ window.DAYLIGHT_PROYECTOS = [
 /* logo: ruta opcional a la imagen del logo (ej. "assets/clientes/acme.png").
    Sin logo se muestran las iniciales. */
 window.DAYLIGHT_CLIENTES = [
-  { nombre: "Cliente Ejemplo 1", sector: "Restaurantes", logo: "" },
-  { nombre: "Cliente Ejemplo 2", sector: "Salud", logo: "" },
-  { nombre: "Cliente Ejemplo 3", sector: "Distribución", logo: "" },
-  { nombre: "Cliente Ejemplo 4", sector: "Agroindustria", logo: "" },
-  { nombre: "Cliente Ejemplo 5", sector: "Servicios", logo: "" },
-  { nombre: "Cliente Ejemplo 6", sector: "Comercio", logo: "" },
+  { nombre: "Universidad Tecnológica de Escuinapa", sector: "Educación superior · Escuinapa, Sinaloa", logo: "" },
 ];
 
-window.DAYLIGHT_TESTIMONIOS = [
-  {
-    texto: "Entendieron nuestro negocio antes de escribir una línea de código. El sistema quedó a tiempo y el soporte responde el mismo día.",
-    autor: "Nombre de ejemplo",
-    puesto: "Director · Cliente Ejemplo 1",
-  },
-  {
-    texto: "Pasamos de hojas de cálculo a un sistema que todo el equipo usa. La capacitación fue clara y sencilla.",
-    autor: "Nombre de ejemplo",
-    puesto: "Administración · Cliente Ejemplo 3",
-  },
-  {
-    texto: "La app de citas se pagó sola en tres meses con las inasistencias que evitamos.",
-    autor: "Nombre de ejemplo",
-    puesto: "Gerente · Cliente Ejemplo 2",
-  },
-];
+/* Testimonios reales de clientes. Formato:
+   { texto: "…", autor: "Nombre Apellido", puesto: "Cargo · Institución" }
+   Si la lista está vacía, el bloque de testimonios no se muestra. */
+window.DAYLIGHT_TESTIMONIOS = [];

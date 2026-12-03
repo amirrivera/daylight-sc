@@ -194,6 +194,12 @@ p { margin: 0 0 1em; }
 .marquee { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); margin-bottom: 3rem; }
 .marquee__track { list-style: none; display: flex; gap: 1.1rem; padding: 0; margin: 0; width: max-content; animation: scroll 32s linear infinite; }
 .marquee:hover .marquee__track { animation-play-state: paused; }
+.marquee.is-static { -webkit-mask-image: none; mask-image: none; margin-bottom: 0; }
+.marquee.is-static .marquee__track { animation: none; width: auto; flex-wrap: wrap; }
+.marquee.is-static .client { padding: 1.3rem 1.8rem 1.3rem 1.3rem; min-width: min(100%, 360px); }
+.marquee.is-static .client__logo { width: 64px; height: 64px; font-size: 1.4rem; border-radius: 16px; }
+.marquee.is-static .client strong { font-size: 1.15rem; }
+.testimonials[hidden] { display: none; }
 .client {
   display: flex; align-items: center; gap: .85rem; padding: .9rem 1.3rem .9rem .9rem; min-width: 230px;
   border: 1px solid rgba(255,255,255,.16); border-radius: var(--radius); background: rgba(255,255,255,.06);
@@ -271,6 +277,7 @@ p { margin: 0 0 1em; }
 .fab__btn--chat svg { fill: none; stroke: var(--white); stroke-width: 2; stroke-linejoin: round; }
 .fab__btn--chat::after { content: ""; position: absolute; top: 6px; right: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--cyan); border: 2px solid var(--night); }
 body.tawk-on .fab__btn--chat { display: none; }
+body.tawk-on .fab { right: auto; left: 20px; } /* la esquina derecha queda para Tawk.to */
 
 /* ---------- Chat integrado ---------- */
 .chat {

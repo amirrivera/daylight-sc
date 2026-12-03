@@ -178,8 +178,8 @@
   const initials = (n) =>
     n
       .split(/\s+/)
-      .filter(Boolean)
-      .slice(0, 2)
+      .filter((w) => w.length > 2) // omite "de", "la", "y"…
+      .slice(0, 3)
       .map((w) => w[0].toUpperCase())
       .join("");
 
@@ -189,10 +189,13 @@
         <span class="client__logo">${c.logo ? `<img src="${esc(c.logo)}" alt="" />` : esc(initials(c.nombre))}</span>
         <div><strong>${esc(c.nombre)}</strong><span>${esc(c.sector)}</span></div>
       </li>`;
-    // Se duplica la lista para un desplazamiento continuo
+    // Con pocos clientes se muestran fijos; con 5 o más, en carrusel continuo (lista duplicada)
+    const animado = CLIENTES.length >= 5 && !prefersReduced;
+    $(".marquee").classList.toggle("is-static", !animado);
     $("#clients-track").innerHTML =
-      CLIENTES.map((c) => item(c)).join("") + (prefersReduced ? "" : CLIENTES.map((c) => item(c, true)).join(""));
+      CLIENTES.map((c) => item(c)).join("") + (animado ? CLIENTES.map((c) => item(c, true)).join("") : "");
 
+    $("#testimonials").hidden = TESTIMONIOS.length === 0;
     $("#testimonials").innerHTML = TESTIMONIOS.map(
       (t) => `
       <figure class="quote reveal">

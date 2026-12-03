@@ -15,8 +15,8 @@ window.DAYLIGHT_CONFIG = {
      ve a Administración → Widget de chat y copia los dos IDs de la URL del script:
      https://embed.tawk.to/<PROPERTY_ID>/<WIDGET_ID>
      Mientras estén vacíos, se usa el chat integrado que entrega la conversación por WhatsApp. */
-  tawkPropertyId: "",
-  tawkWidgetId: "",
+  tawkPropertyId: "6b11a5f9e2258aa1a4458ad2",
+  tawkWidgetId: "1k8uf0mak",
 
   // Horario de atención que se muestra en el chat
   horario: "Lun a Vie · 9:00 – 18:00 (hora del Pacífico)",
