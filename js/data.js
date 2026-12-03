@@ -6,68 +6,15 @@
    ========================================================= */
 window.DAYLIGHT_PROYECTOS = [
   {
-    titulo: "Punto de venta para restaurantes",
-    cliente: "Cliente de ejemplo · Restaurantero",
+    titulo: "Sistema de Preinscripciones",
+    cliente: "Universidad Tecnológica de Escuinapa",
     categoria: "sistemas",
-    resumen: "Sistema POS con comandas en cocina, control de mesas, inventario y corte de caja.",
-    detalle: "Aplicación web instalable que funciona sin internet y sincroniza al reconectar. Redujo el tiempo de toma de pedidos y eliminó los descuadres de caja al cierre del día.",
-    tecnologias: ["React", "Node.js", "PostgreSQL", "PWA"],
-    resultado: "-40% tiempo por orden",
-    imagen: "",
-    enlace: "",
-  },
-  {
-    titulo: "App de citas para clínica",
-    cliente: "Cliente de ejemplo · Salud",
-    categoria: "movil",
-    resumen: "App móvil para agendar, confirmar y recordar citas por WhatsApp.",
-    detalle: "Pacientes agendan desde la app; el personal administra la agenda desde un panel web. Recordatorios automáticos que bajaron las inasistencias.",
-    tecnologias: ["Flutter", "Firebase", "WhatsApp API"],
-    resultado: "-35% inasistencias",
-    imagen: "",
-    enlace: "",
-  },
-  {
-    titulo: "Portal de facturación CFDI 4.0",
-    cliente: "Cliente de ejemplo · Distribuidora",
-    categoria: "web",
-    resumen: "Autofacturación para clientes finales con timbrado y envío automático.",
-    detalle: "Los clientes generan su factura con el ticket de compra. Integración con PAC, validación de datos fiscales y descarga de XML/PDF.",
-    tecnologias: ["Next.js", "API PAC", "MySQL"],
-    resultado: "+1,200 facturas/mes",
-    imagen: "",
-    enlace: "",
-  },
-  {
-    titulo: "Monitoreo agrícola",
-    cliente: "Cliente de ejemplo · Agroindustria",
-    categoria: "sistemas",
-    resumen: "Tablero de riego y clima con sensores en campo y alertas.",
-    detalle: "Lecturas de humedad y temperatura en tiempo real, histórico por parcela y alertas por SMS cuando un valor sale de rango.",
-    tecnologias: ["IoT", "Python", "Grafana"],
-    resultado: "-20% consumo de agua",
-    imagen: "",
-    enlace: "",
-  },
-  {
-    titulo: "Asistente con IA para atención",
-    cliente: "Cliente de ejemplo · Servicios",
-    categoria: "ia",
-    resumen: "Bot que responde preguntas frecuentes y pasa los casos a un asesor humano.",
-    detalle: "Entrenado con la documentación del negocio; atiende 24/7 en web y WhatsApp y deriva a un asesor cuando detecta un caso complejo.",
-    tecnologias: ["LLM", "RAG", "WhatsApp API"],
-    resultado: "70% resuelto sin asesor",
-    imagen: "",
-    enlace: "",
-  },
-  {
-    titulo: "Sitio corporativo y catálogo",
-    cliente: "Cliente de ejemplo · Comercio",
-    categoria: "web",
-    resumen: "Sitio rápido con catálogo administrable y pedidos por WhatsApp.",
-    detalle: "Panel para que el cliente actualice productos y precios sin depender de un programador. Optimizado para búsquedas locales.",
-    tecnologias: ["Astro", "CMS", "SEO"],
-    resultado: "x3 contactos mensuales",
+    resumen:
+      "Sistema de Preinscripción para aspirantes a la universidad con dashboard para control de información.",
+    detalle:
+      "Aplicación web instalable que funciona sin internet y sincroniza al reconectar. Redujo la necesidad de trasladarse a la universidad para dejar documentación.",
+    tecnologias: ["React JSX", "Node.js", "PostgreSQL", "PWA"],
+    resultado: "redujo los tramites de 5 días a 1 día",
     imagen: "",
     enlace: "",
   },
@@ -76,7 +23,11 @@ window.DAYLIGHT_PROYECTOS = [
 /* logo: ruta opcional a la imagen del logo (ej. "assets/clientes/acme.png").
    Sin logo se muestran las iniciales. */
 window.DAYLIGHT_CLIENTES = [
-  { nombre: "Universidad Tecnológica de Escuinapa", sector: "Educación superior · Escuinapa, Sinaloa", logo: "" },
+  {
+    nombre: "Universidad Tecnológica de Escuinapa",
+    sector: "Educación superior · Escuinapa, Sinaloa",
+    logo: "assets/clientes/utlogo.jpeg",
+  },
 ];
 
 /* Testimonios reales de clientes. Formato:
