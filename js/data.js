@@ -18,6 +18,19 @@ window.DAYLIGHT_PROYECTOS = [
     imagen: "",
     enlace: "",
   },
+  {
+    titulo: "Sistema de Control de Asistencia",
+    cliente: "Universidad Tecnológica de Escuinapa",
+    categoria: "sistemas",
+    resumen:
+      "Sistema web para el registro y seguimiento de asistencias de alumnos",
+    detalle:
+      "Aplicación web que permite a los docentes registrar y administrar las asistencias de sus grupos, consultar registros y gestionar información de manera centralizada.",
+    tecnologias: ["React JSX", "Node.js", "Express.js"],
+    resultado: "redujo el uso de Excel y disminuyó el tiempo de trabajo",
+    imagen: "",
+    enlace: "",
+  },
 ];
 
 /* logo: ruta opcional a la imagen del logo (ej. "assets/clientes/acme.png").
