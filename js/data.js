@@ -43,7 +43,7 @@ window.DAYLIGHT_PROYECTOS = [
       "Plataforma web que centraliza las memorias de estadías en un repositorio digital, facilitando la carga, organización, búsqueda y consulta de documentos académicos. Permite mantener la información accesible y organizada para su aprovechamiento institucional.",
     tecnologias: ["React JSX", "Node.js", "Express.js", "MySQL"],
     resultado:  "Centralizó la documentación académica, facilitó la consulta de memorias de estadías y redujo la dependencia de archivos físicos.",
-    imagen: "",
+    imagen: "assets/proyectos/Sistema_memorias_1.jpg",
     enlace: "",
   },
   {
