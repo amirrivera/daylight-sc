@@ -54,9 +54,8 @@ window.DAYLIGHT_PROYECTOS = [
       "Sistema web para administrar pacientes, organizar expedientes médicos, gestionar consultas y generar recetas médicas.",
     detalle:
       "Sistema web diseñado para centralizar la información de los pacientes y facilitar la gestión de expedientes médicos, consultas y registros clínicos, permitiendo organizar los tratamientos prescritos y mantener un mejor control de la información del consultorio.",
-
     tecnologias: ["React JSX", "Node.js", "Express.js"],
-    resultado:  "Digitalizó la gestión del consultorio, centralizó la información de los pacientes y agilizó la administración de consultas y la creación de recetas médicas, optimizando los procesos administrativos.",
+    resultado:  "Digitalizó la gestión del consultorio, centralizó la información de los pacientes, agilizó la administración de consultas y la creación de recetas médicas, optimizando los procesos administrativos.",
     imagen: "",
     enlace: "",
   },
