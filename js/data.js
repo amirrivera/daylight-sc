@@ -14,7 +14,8 @@ window.DAYLIGHT_PROYECTOS = [
     detalle:
       "Aplicación web instalable que funciona sin internet y sincroniza al reconectar. Redujo la necesidad de trasladarse a la universidad para dejar documentación.",
     tecnologias: ["React JSX", "Node.js", "PostgreSQL", "PWA"],
-    resultado: "Redujo los tramites de 5 días a 1 día",
+    // resultado: "Redujo los tramites de 5 días a 1 día",
+    resultado: "Redujo el tiempo del proceso de preinscripción de 5 días a 1 día, optimizando la gestión de solicitudes y agilizando la atención a los aspirantes.",
     imagen: "",
     enlace: "",
   },
@@ -27,7 +28,8 @@ window.DAYLIGHT_PROYECTOS = [
     detalle:
       "Aplicación web que permite a los docentes registrar y administrar las asistencias de sus grupos, consultar registros y gestionar información de manera centralizada.",
     tecnologias: ["React JSX", "Node.js", "Express.js"],
-    resultado: "Redujo el uso de Excel y disminuyó el tiempo de trabajo",
+    // resultado: "Redujo el uso de Excel y disminuyó el tiempo de trabajo",
+    resultado: "Digitalizó el registro de asistencias, redujo la dependencia de archivos Excel y optimizó los tiempos de trabajo y gestión docente.",
     imagen: "",
     enlace: "",
   },
