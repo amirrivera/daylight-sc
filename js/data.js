@@ -22,7 +22,7 @@ window.DAYLIGHT_PROYECTOS = [
   {
     titulo: "Sistema de Control de Asistencia",
     cliente: "Universidad Tecnológica de Escuinapa",
-    categoria: "sistemas",,
+    categoria: "sistemas",
     resumen:
       "Sistema web para el registro y seguimiento de asistencias de alumnos",
     detalle:
