@@ -14,7 +14,7 @@ window.DAYLIGHT_PROYECTOS = [
     detalle:
       "Aplicación web instalable que funciona sin internet y sincroniza al reconectar. Redujo la necesidad de trasladarse a la universidad para dejar documentación.",
     tecnologias: ["React JSX", "Node.js", "PostgreSQL", "PWA"],
-    resultado: "redujo los tramites de 5 días a 1 día",
+    resultado: "Redujo los tramites de 5 días a 1 día",
     imagen: "",
     enlace: "",
   },
@@ -27,7 +27,21 @@ window.DAYLIGHT_PROYECTOS = [
     detalle:
       "Aplicación web que permite a los docentes registrar y administrar las asistencias de sus grupos, consultar registros y gestionar información de manera centralizada.",
     tecnologias: ["React JSX", "Node.js", "Express.js"],
-    resultado: "redujo el uso de Excel y disminuyó el tiempo de trabajo",
+    resultado: "Redujo el uso de Excel y disminuyó el tiempo de trabajo",
+    imagen: "",
+    enlace: "",
+  },
+  {
+    titulo: "Sistema de Repositorio de Memorias de Estadías",
+    cliente: "Universidad Tecnológica de Escuinapa",
+    categoria: "sistemas",
+    resumen:
+      "Plataforma web para almacenar, consultar y administrar memorias de estadías profesionales de los alumnos.",
+    detalle:
+      "Sistema web que centraliza las memorias de estadías en un repositorio digital, facilitando la carga, organización, búsqueda y consulta de documentos académicos. Permite mantener la información accesible y organizada para su aprovechamiento institucional.",
+    tecnologias: ["React JSX", "Node.js", "Express.js"],
+    resultado:  "Centralizó la documentación académica, facilitó la consulta de memorias de estadías y redujo la dependencia de archivos físicos.",
+
     imagen: "",
     enlace: "",
   },
